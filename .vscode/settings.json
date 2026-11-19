@@ -5,5 +5,5 @@
         "**/bin": true,
         "**/.vs": true
     },
-    "cmake.sourceDirectory": "E:/CODE/Arduino/codecode/mega2560"
+    "cmake.sourceDirectory": "D:/PROJECT/NCKH-Robot/NKCH-ARSAC/mega2560"
 }

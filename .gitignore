@@ -31,3 +31,12 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Generated SAC training artifacts
+model_SAC_original/results/
+
+# Large input dataset kept out of git (provide locally before training)
+model_SAC_original/randomization_CLF_results.xlsx
+
+# TensorBoard event files
+*.tfevents.*
